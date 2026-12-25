@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>看板</title>
+<meta name="description" content="看板：一個人用的任務看板，看板、時間軸、燃盡圖和累積流量圖，資料只存在自己的電腦。">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="icon-192.png" alt="" width="32" height="32">看板</a>
+  <nav><a href="index.html" class=on>首頁</a><a href="download.html">下載</a><a href="guide.html">使用說明</a><a href="changelog.html">更新紀錄</a><a href="https://github.com/cht90845/kanban/releases">所有版本</a></nav>
+</header>
+<main>
+<section class="hero center">
+  <img class="logo" src="icon-192.png" alt="" width="96" height="96">
+  <h1>看板</h1>
+  <p class="tagline">一個人用的任務看板，看得到自己做事的節奏</p>
+  <p class="lead">卡片在欄之間拖拉，每次移動都會記下來。不用帳號，資料只存在這台電腦。</p>
+  <p class="actions"><a class="button primary" href="download.html">下載</a><a class="button" href="guide.html">使用說明</a></p>
+  <img class="shot" src="img/board.jpg" alt="看板畫面：待辦、進行中、等回覆、完成四欄的卡片" width="1600" height="1000">
+</section>
+
+<section class="latest">
+  <div class="grow"><span class="fine">最新版本</span><h3>看板 0.1.0</h3><a href="changelog.html">更新內容 →</a></div>
+  <a class="button primary" href="download.html">下載</a>
+</section>
+
+<section class="tiles">
+  <article><h3>同一份卡片，很多種圖</h3><p>看板、清單、時間軸，還有燃盡圖、累積流量圖和週期時間，都從卡片的移動紀錄算出來。</p><a href="guide.html#s2">看哪些圖 →</a></article>
+  <article><h3>類型、模板、規劃書</h3><p>卡片分任務、問題、規劃項目，套模板就帶好欄位與清單；每個看板還有自己的 Markdown 規劃書。</p><a href="guide.html#s3">卡片與規劃書 →</a></article>
+  <article><h3>只在你的電腦</h3><p>不用帳號、不上傳。可以加密備份；裝了 Ollama 的話，還能用本機的 AI 助理整理卡片。</p><a href="guide.html#s4">備份與 AI →</a></article>
+</section>
+
+<section class="plain">
+  <img class="shot" src="img/timeline.jpg" alt="時間軸：卡片的日期長條、前後順序的箭頭與里程碑" width="1600" height="1000">
+  <p class="fine shot-cap">時間軸：長條是卡片的起訖日，箭頭是前後順序，最上面是里程碑。</p>
+  <img class="shot" src="img/stats.jpg" alt="統計：燃盡圖與累積流量圖" width="1600" height="1000">
+  <p class="fine shot-cap">統計：燃盡圖、累積流量圖與本週完成的張數。</p>
+</section>
+
+<p class="fine center">畫面裡是示範資料。看板沒有自己的伺服器，資料不會離開你的電腦。</p>
+
+</main>
+<footer>
+  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/kanban/releases">所有版本</a> · 目前版本 0.1.0</p>
+  <p class="fine">看板是獨立專案。</p>
+</footer>
+</body>
+</html>

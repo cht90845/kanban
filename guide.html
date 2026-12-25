@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>使用說明 · 看板</title>
+<meta name="description" content="看板：一個人用的任務看板，看板、時間軸、燃盡圖和累積流量圖，資料只存在自己的電腦。">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="icon-192.png" alt="" width="32" height="32">看板</a>
+  <nav><a href="index.html">首頁</a><a href="download.html">下載</a><a href="guide.html" class=on>使用說明</a><a href="changelog.html">更新紀錄</a><a href="https://github.com/cht90845/kanban/releases">所有版本</a></nav>
+</header>
+<main>
+<div class="with-side docs has-outline"><aside class="side"><span class="side-title">使用說明</span><a href="guide.html" class=on>使用說明</a></aside><div class="doc"><h1>使用說明</h1>
+<p>第一次打開時有幾步導覽。不熟看板的話，可以在「設定與備份」切成<strong>簡單模式</strong>，只留最常用的按鈕。</p>
+
+<h2 id="s1">看板與卡片</h2>
+<p>每一欄是一個階段，例如待辦、進行中、完成。按「新增卡片」或在欄底下直接打字新增，把卡片拖到別欄就是往前推進。</p>
+<ul>
+  <li>快速新增可以順便打 <code>/問題</code>（類型）、<code>#家裡</code>（標籤）和日期。</li>
+  <li>欄可以設「進行中最多幾張」，超過只會提醒，不會擋你。</li>
+  <li>點卡片打開詳細：說明、子任務清單、到期日、標籤、前後順序。</li>
+  <li>刪掉的卡片在垃圾桶，做完不想看的可以封存；<code>Ctrl+Z</code> 復原。</li>
+</ul>
+
+<h2 id="s2">各種圖</h2>
+<ul>
+  <li><strong>清單</strong>：所有卡片排成表格，可以排序、篩選。</li>
+  <li><strong>時間軸</strong>：卡片的起訖日排成長條，拖長條就改日期；箭頭是前後順序，順序錯了會變紅色虛線。</li>
+  <li><strong>統計</strong>：燃盡圖、累積流量圖、週期時間。這些都從卡片的移動紀錄算出，所以用得越久越準。</li>
+</ul>
+
+<h2 id="s3">類型、模板與規劃書</h2>
+<p>「卡片管理」可以改卡片類型：每種類型有自己的欄位、圖示、顏色和模板。內建任務、問題、規劃項目三種。</p>
+<p>每個看板有自己的<strong>規劃書</strong>（Markdown）。每次儲存都留一個版本，可以比對兩版差異；規劃書裡的待辦可以轉成卡片，卡片完成時會自動打勾。</p>
+<p>「問題」類型的卡片會記現象、調查進度和嚴重度，新增時會列出相似的舊問題。</p>
+
+<h2 id="s4">備份與 AI 助理</h2>
+<p>資料存在 <code>%LOCALAPPDATA%\Kanban</code>。在「設定與備份」可以做<strong>加密備份</strong>與還原，也能匯出 CSV、JSON。Komyaku 的備份功能也會備份整個資料夾。</p>
+<p>如果這台電腦裝了 <a href="https://ollama.com/">Ollama</a>，可以在設定裡填位址和模型，讓 AI 助理幫你拆子任務、整理卡片。它只提建議，你勾選後按「套用」才會寫入，也可以整批復原。不連雲端。</p>
+<nav class="steps"><span></span><span></span></nav></div><aside class="outline"><span class="toc-title">此頁內容</span><a href="#s1">看板與卡片</a><a href="#s2">各種圖</a><a href="#s3">類型、模板與規劃書</a><a href="#s4">備份與 AI 助理</a></aside></div>
+</main>
+<footer>
+  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/kanban/releases">所有版本</a> · 目前版本 0.1.0</p>
+  <p class="fine">看板是獨立專案。</p>
+</footer>
+</body>
+</html>
